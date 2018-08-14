@@ -1,2 +1,2 @@
-* 1. 1. [Home](https://github.com/ScottCooleyDeque/test/wiki)
-* 1. 1. [Test](https://github.com/ScottCooleyDeque/test/wiki/test)
+[Home](https://github.com/ScottCooleyDeque/test/wiki)
+[Test](https://github.com/ScottCooleyDeque/test/wiki/test)
