@@ -1,0 +1,1 @@
+&copy; 2018 Scott Cooley.  All Rights Reserved.  This is only a test.  If this had been an actual footer, this would include official information.
